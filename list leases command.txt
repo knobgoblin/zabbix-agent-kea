@@ -1,0 +1,1 @@
+curl --noproxy '*' -u kea-api:$(sudo cat /etc/kea/kea-api-password)   -X POST -H "Content-Type: application/json"   -d '{ "command": "lease4-get-all", "service": [ "dhcp4" ] }'   http://127.0.0.1:8000/
